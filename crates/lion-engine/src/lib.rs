@@ -7,6 +7,7 @@
 //! change when documents start coming off the network.
 
 pub mod message_page;
+pub mod render;
 pub mod start_page;
 pub mod supporters_page;
 pub mod theme;
@@ -16,6 +17,7 @@ pub mod typography;
 
 use lion_paint::{DisplayList, Size};
 use theme::{Palette, DARK};
+use render::render_html;
 
 /// The address the browser opens with.
 pub const START_URL: &str = "lion://start";
@@ -266,7 +268,18 @@ impl Engine {
             Route::Supporters => supporters_page::build(size, &self.palette),
             Route::Loading { url } => transport_page::loading(size, &self.palette, url),
             Route::Fetched => match &self.page {
-                Some(page) => transport_page::fetched(size, &self.palette, &self.url, page),
+                Some(page) => {
+                    // Use the new HTML rendering pipeline for textual documents
+                    if let Some(text) = &page.text {
+                        if !text.trim().is_empty() {
+                            render_html(text, size, &self.palette)
+                        } else {
+                            transport_page::fetched(size, &self.palette, &self.url, page)
+                        }
+                    } else {
+                        transport_page::fetched(size, &self.palette, &self.url, page)
+                    }
+                }
                 None => transport_page::loading(size, &self.palette, &self.url),
             },
             Route::Failed { url, message } => {

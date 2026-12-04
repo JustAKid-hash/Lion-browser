@@ -7,3 +7,6 @@ license.workspace = true
 
 [dependencies]
 lion-paint.workspace = true
+lion-dom.workspace = true
+lion-css.workspace = true
+lion-layout.workspace = true

@@ -615,6 +615,9 @@ dependencies = [
 name = "lion-engine"
 version = "0.1.0"
 dependencies = [
+ "lion-css",
+ "lion-dom",
+ "lion-layout",
  "lion-paint",
 ]
 
