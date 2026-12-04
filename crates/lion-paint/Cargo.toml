@@ -1,0 +1,8 @@
+[package]
+name = "lion-paint"
+description = "Backend-agnostic display list shared by the Lion engine and any renderer."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

@@ -1,0 +1,17 @@
+[package]
+name = "lion-gdext"
+description = "Godot 4 renderer and browser view for the Lion engine."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+godot = { version = "0.5.6", features = ["api-4-7"] }
+lion-ca.workspace = true
+lion-engine.workspace = true
+lion-net.workspace = true
+lion-paint.workspace = true
+lion-proto.workspace = true

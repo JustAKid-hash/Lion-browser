@@ -1,0 +1,12 @@
+[package]
+name = "liond"
+description = "The Lion origin server: LION/1.0 over TLS 1.3."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+lion-ca.workspace = true
+lion-dns.workspace = true
+lion-net.workspace = true
+lion-proto.workspace = true

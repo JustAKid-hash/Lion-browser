@@ -1,0 +1,11 @@
+/target
+/godot/bin/*.dll
+/godot/bin/*.so
+/godot/bin/*.dylib
+/godot/.godot/
+/godot/screenshot*.png
+/godot/shot-*.png
+/build-gdext.log
+/.lion/
+*.pem
+*.key

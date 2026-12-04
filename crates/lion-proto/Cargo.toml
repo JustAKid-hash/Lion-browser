@@ -1,0 +1,8 @@
+[package]
+name = "lion-proto"
+description = "LION/1.0 and LIONDNS wire formats, shared by every Lion component."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

@@ -1,0 +1,9 @@
+[package]
+name = "lion-engine"
+description = "Lion page engine: routes, palette and the pages the browser can build today."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+lion-paint.workspace = true

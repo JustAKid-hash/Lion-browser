@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/lion-proto",
+    "crates/lion-paint",
+    "crates/lion-ca",
+    "crates/lion-net",
+    "crates/lion-dns",
+    "crates/lion-engine",
+    "crates/lion-gdext",
+    "crates/liond",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+lion-proto = { path = "crates/lion-proto" }
+lion-paint = { path = "crates/lion-paint" }
+lion-ca = { path = "crates/lion-ca" }
+lion-net = { path = "crates/lion-net" }
+lion-dns = { path = "crates/lion-dns" }
+lion-engine = { path = "crates/lion-engine" }
+hex = "0.4"
+ed25519-dalek = "2.1"
+rand = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "1.0"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
