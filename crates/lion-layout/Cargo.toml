@@ -1,0 +1,18 @@
+[package]
+name = "lion-layout"
+description = "Lion layout engine: block/inline flow, flexbox subset, text shaping."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+lion-proto.workspace = true
+lion-paint.workspace = true
+lion-dom.workspace = true
+lion-css.workspace = true
+harfbuzz = { version = "0.8", optional = true }
+unicode-linebreak.workspace = true
+
+[features]
+default = []
+harfbuzz = ["dep:harfbuzz"]

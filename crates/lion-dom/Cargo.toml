@@ -1,0 +1,14 @@
+[package]
+name = "lion-dom"
+description = "Lion HTML parser and DOM tree."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+lion-proto.workspace = true
+lion-paint.workspace = true
+html5ever.workspace = true
+markup5ever_rcdom.workspace = true
+selectors.workspace = true
+cssparser.workspace = true

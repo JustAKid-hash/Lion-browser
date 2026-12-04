@@ -1,0 +1,13 @@
+[package]
+name = "lion-css"
+description = "LionCSS engine: style attributes only, Tailwind tokens, no classes."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+lion-proto.workspace = true
+lion-paint.workspace = true
+lion-dom.workspace = true
+cssparser.workspace = true
+selectors.workspace = true
