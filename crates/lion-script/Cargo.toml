@@ -1,0 +1,22 @@
+[package]
+name = "lion-script"
+description = "Scripting APIs for Lion browser: JavaScript (QuickJS) and Lua with shared lion.* API surface."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+lion-proto.workspace = true
+lion-net.workspace = true
+tokio.workspace = true
+futures.workspace = true
+serde.workspace = true
+serde_json = "1.0"
+thiserror.workspace = true
+uuid = { version = "1.8", features = ["v4", "serde"] }
+async-trait = "0.1"
+
+# These are kept for when we implement the full engines
+# rquickjs.workspace = true
+# mlua.workspace = true
+# url = "2.5"

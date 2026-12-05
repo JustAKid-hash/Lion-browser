@@ -10,6 +10,7 @@ members = [
     "crates/lion-css",
     "crates/lion-layout",
     "crates/lion-engine",
+    "crates/lion-script",
     "crates/lion-gdext",
     "crates/liond",
 ]
@@ -29,6 +30,7 @@ lion-dom = { path = "crates/lion-dom" }
 lion-css = { path = "crates/lion-css" }
 lion-layout = { path = "crates/lion-layout" }
 lion-engine = { path = "crates/lion-engine" }
+lion-script = { path = "crates/lion-script" }
 hex = "0.4"
 ed25519-dalek = "2.1"
 rand = "0.8"
@@ -40,6 +42,10 @@ selectors = "0.24"
 cssparser = "0.28"
 harfbuzz = "0.8"
 unicode-linebreak = "0.1"
+rquickjs = { version = "0.13", features = ["futures"] }
+mlua = { version = "0.12", features = ["send", "serde", "lua54", "vendored"] }
+tokio = { version = "1.40", features = ["full"] }
+futures = "0.3"
 
 [profile.dev]
 opt-level = 1
